@@ -1,0 +1,10 @@
+node_modules
+.output
+.data
+.nuxt
+dist
+public/talks/demo
+bun.lockb
+.env
+.env.*
+.DS_Store

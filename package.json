@@ -1,0 +1,36 @@
+{
+  "name": "cestbon",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.3.13",
+  "scripts": {
+    "dev": "bun run slidev:build && nuxt dev",
+    "build": "bun run slidev:build && nuxt build",
+    "generate": "bun run slidev:build && nuxt generate",
+    "preview": "nuxt preview",
+    "prepare": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "slidev": "slidev talks/demo/slides.md",
+    "slidev:build": "slidev build talks/demo/slides.md --out ../../public/talks/demo --base /talks/demo/",
+    "slidev:export": "slidev export talks/demo/slides.md --output ../../public/talks/demo.pdf",
+    "slides:dev": "slidev talks/demo/slides.md",
+    "slides:build": "slidev build talks/demo/slides.md --out ../../public/talks/demo --base /talks/demo/",
+    "slides:export": "slidev export talks/demo/slides.md --output ../../public/talks/demo.pdf"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^52.16.0",
+    "@types/bun": "latest",
+    "vue-tsc": "^3.3.5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.14.0",
+    "better-sqlite3": "^12.11.1",
+    "nuxt": "^4.4.8",
+    "vue": "^3.5.38",
+    "vue-router": "^5.1.0"
+  }
+}
